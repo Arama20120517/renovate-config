@@ -18,7 +18,7 @@ jobs:
           persist-credentials: false
 
       - name: Validate repository-level Renovate presets
-        uses: docker://renovate/renovate:45.28.5@sha256:17338ec30fbcd96e7f3bd49ce8160672a9dd1ddd7b3217dd5efdad3b718d53b4
+        uses: docker://renovate/renovate:45.30.1@sha256:59cfc2ce60010e84ff131e91ebf34f0fda9ceb208a9ef709cfc46dab8d0e80a0
         with:
           entrypoint: /usr/local/sbin/renovate-config-validator
           args: --strict --no-global default.json
